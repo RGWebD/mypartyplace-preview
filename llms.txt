@@ -1,0 +1,35 @@
+# My Party Place, Inc
+
+> Outdoor event venue on a 5-acre spring-fed lake in Mandarin, Jacksonville, Florida. Hosts birthday and graduation parties, weddings and receptions, company picnics and team building, baby showers, holiday parties and more. Owned and hosted by Bill & Reba Shrewsbury.
+
+- Address: 11199 Lake Bluff Rd, Jacksonville, FL 32257
+- Phone: (904) 813-8287
+- Email: MyPartyPlaceInc@Yahoo.com
+- Rating: 4.8 stars from 29 Google reviews
+- Hours: events by reservation; call to check availability
+- Facebook: https://www.facebook.com/MyPartyPlaceInc
+
+## Amenities
+5-acre spring-fed lake with a rolling green hill; canoeing; catch and release fishing (bring your own poles); zip-line and rope swing over the lake (additional waiver required); pool and jacuzzi; pool-side lounge chairs and bistro seating; BBQ pavilion; sand volleyball court; basketball; corn hole; ping-pong; playground; restroom facility; on-site parking; wheelchair accessible entrance, parking and restroom.
+
+## Pricing (guest fee, plus $250 per hour; holiday rates vary)
+- Up to 20 guests: $350
+- 21–40 guests: $550
+- 41–60 guests: $800
+- 61–80 guests: $1,100
+- 81–100 guests: $1,500
+Event insurance required for every booking (day-of policy listing My Party Place as additional insured, copy due 30 days before the event; available through EventGuard: https://www.eventguard.ai/venues/my-party-place).
+Rentals: Table linens, Table settings: plates, flatware, glasses and flutes, Coffee percolator, Beverage dispensers, Wedding arch with linens, greenery and flowers, Table centerpieces and flowers, Decorating service, Dance floor.
+Policies: approved outside licensed caterers; bring your own beer and wine with a licensed bartender; outside DJs and bands welcome.
+
+## Pages
+- [Home](https://rgwebd.github.io/mypartyplace-preview/)
+- [The Grounds](https://rgwebd.github.io/mypartyplace-preview/grounds.html): party map of the lake, gazebo, zip-line, pool, pavilion, games, playground and lawn
+- [Parties](https://rgwebd.github.io/mypartyplace-preview/parties.html)
+- [Weddings](https://rgwebd.github.io/mypartyplace-preview/weddings.html)
+- [Company Events](https://rgwebd.github.io/mypartyplace-preview/company-events.html)
+- [Pricing](https://rgwebd.github.io/mypartyplace-preview/pricing.html): guest fees, hourly rate, insurance, rentals, planner
+- [Gallery](https://rgwebd.github.io/mypartyplace-preview/gallery.html)
+- [Reviews](https://rgwebd.github.io/mypartyplace-preview/reviews.html)
+- [FAQ](https://rgwebd.github.io/mypartyplace-preview/faq.html)
+- [Contact](https://rgwebd.github.io/mypartyplace-preview/contact.html)

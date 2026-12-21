@@ -1,0 +1,1 @@
+{"name": "My Party Place", "short_name": "My Party Place", "icons": [{"src": "favicon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "favicon-512.png", "sizes": "512x512", "type": "image/png"}], "theme_color": "#0A4C51", "background_color": "#FFFBF3", "display": "standalone", "start_url": "../"}
